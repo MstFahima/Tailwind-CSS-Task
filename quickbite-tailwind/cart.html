@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   QuickBite | Your Cart
+  </title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+ </head>
+ <body class="m-0 bg-white font-sans text-[#252a30] leading-relaxed">
+  <header class="sticky top-0 z-50 flex flex-wrap md:flex-nowrap items-center justify-between gap-5 border-b border-[#eee4da] bg-white px-[4.5%] lg:px-[max(4.5%,calc((100%-1120px)/2))] py-3 md:py-[17px]">
+   <a class="no-underline text-inherit transition-colors duration-200 text-[22px] font-black" href="index.html">
+    <img alt="QuickBite Logo" class="block max-w-full object-cover" src="assets/images/logo.png" width="150"/>
+   </a>
+   <nav class="order-3 md:order-none flex w-full md:w-auto items-center justify-between md:justify-start gap-3 md:gap-[22px] text-[11px] md:text-[13px] font-bold">
+    <a class="no-underline text-inherit transition-colors duration-200 hover:text-[#ef4b24]" href="index.html">
+     Home
+    </a>
+    <a class="no-underline text-inherit transition-colors duration-200 hover:text-[#ef4b24]" href="menu.html">
+     Menu
+    </a>
+    <a class="no-underline text-inherit transition-colors duration-200 hover:text-[#ef4b24]" href="about.html">
+     About
+    </a>
+    <a class="no-underline text-inherit transition-colors duration-200 hover:text-[#ef4b24]" href="contact.html">
+     Contact
+    </a>
+   </nav>
+   <aside class="flex items-center gap-3 md:gap-[22px] text-[13px] font-bold">
+    <a class="no-underline text-inherit transition-colors duration-200" href="cart.html">
+     Cart
+    </a>
+    <a class="no-underline text-inherit transition-colors duration-200 inline-block cursor-pointer rounded-lg border-0 bg-[#ef4b24] px-[18px] py-3 text-xs font-extrabold text-white transition hover:bg-[#d93d1b] px-[13px] py-[9px]" href="login.html">
+     Login
+    </a>
+   </aside>
+  </header>
+  <main class="min-w-0">
+   <section class="px-[4.5%] lg:px-[max(4.5%,calc((100%-1120px)/2))] py-[65px] max-[440px]:py-[45px]">
+    <p class="mb-3 text-[10px] font-black tracking-[2px] text-[#ef4b24]">
+     ALMOST THERE
+    </p>
+    <h1 class="text-[clamp(28px,3vw,38px)] leading-tight font-bold">
+     Your shopping cart
+    </h1>
+    <p class="mt-5 text-xs text-[#747b85]">
+     Review your favorites before checking out.
+    </p>
+    <div class="mt-[25px] grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_300px] items-start gap-[22px]">
+     <div class="rounded-[15px] border border-[#eee4da] bg-white p-4 md:p-6">
+      <div class="grid grid-cols-[minmax(0,1.5fr)_0.6fr_0.7fr] sm:grid-cols-[2fr_0.6fr_0.7fr_0.6fr] items-center gap-2.5 border-b border-[#eee4da] py-3.5 text-[10px] sm:text-xs bg-[#fff8f0] p-2.5">
+       <b>
+        Item
+       </b>
+       <b>
+        Price
+       </b>
+       <b>
+        Qty
+       </b>
+       <b class="max-[440px]:hidden">
+        Total
+       </b>
+      </div>
+      <div class="grid grid-cols-[minmax(0,1.5fr)_0.6fr_0.7fr] sm:grid-cols-[2fr_0.6fr_0.7fr_0.6fr] items-center gap-2.5 border-b border-[#eee4da] py-3.5 text-[10px] sm:text-xs">
+       <div class="flex items-center gap-[9px]">
+        <img alt="Classic Burger" class="block max-w-full object-cover h-[45px] w-12 rounded-[7px]" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+        <span>
+         <b class="block text-[11px]">
+          Classic Burger
+         </b>
+         <small class="block text-[10px] text-[#747b85]">
+          Freshly prepared
+         </small>
+        </span>
+       </div>
+       <span>
+        $5.99
+       </span>
+       <span>
+        −　1　+
+       </span>
+       <b class="max-[440px]:hidden">
+        $5.99
+       </b>
+      </div>
+      <div class="grid grid-cols-[minmax(0,1.5fr)_0.6fr_0.7fr] sm:grid-cols-[2fr_0.6fr_0.7fr_0.6fr] items-center gap-2.5 border-b border-[#eee4da] py-3.5 text-[10px] sm:text-xs">
+       <div class="flex items-center gap-[9px]">
+        <img alt="Fresh Lemonade" class="block max-w-full object-cover h-[45px] w-12 rounded-[7px]" src="https://i.pinimg.com/originals/99/2b/a6/992ba606907bad9f112faf07ee13551b.jpg"/>
+        <span>
+         <b class="block text-[11px]">
+          Fresh Lemonade
+         </b>
+         <small class="block text-[10px] text-[#747b85]">
+          Freshly prepared
+         </small>
+        </span>
+       </div>
+       <span>
+        $2.49
+       </span>
+       <span>
+        −　1　+
+       </span>
+       <b class="max-[440px]:hidden">
+        $2.49
+       </b>
+      </div>
+      <p class="mt-5">
+       <a class="no-underline text-inherit transition-colors duration-200 text-xs font-extrabold text-[#ef4b24]" href="menu.html">
+        ← Continue shopping
+       </a>
+      </p>
+     </div>
+     <aside class="rounded-[15px] border border-[#eee4da] bg-white p-4 md:p-6">
+      <h2 class="mb-[15px] text-[19px] font-bold">
+       Order summary
+      </h2>
+      <p class="flex justify-between gap-2.5 py-2.5 text-xs text-[#747b85]">
+       <span>
+        Subtotal
+       </span>
+       <b>
+        $8.48
+       </b>
+      </p>
+      <p class="flex justify-between gap-2.5 py-2.5 text-xs text-[#747b85]">
+       <span>
+        Delivery fee
+       </span>
+       <b>
+        $2.00
+       </b>
+      </p>
+      <p class="flex justify-between gap-2.5 py-2.5 text-xs text-[#747b85]">
+       <span>
+        Estimated tax
+       </span>
+       <b>
+        $0.68
+       </b>
+      </p>
+      <p class="flex justify-between gap-2.5 py-2.5 text-xs text-[#747b85] mt-1.5 border-t border-[#eee4da] pt-[15px] text-[15px] text-[#252a30]">
+       <b>
+        Total
+       </b>
+       <b>
+        $11.16
+       </b>
+      </p>
+      <a class="no-underline text-inherit transition-colors duration-200 inline-block cursor-pointer rounded-lg border-0 bg-[#ef4b24] px-[18px] py-3 text-xs font-extrabold text-white transition hover:bg-[#d93d1b] mt-[15px] block w-full text-center" href="checkout.html">
+       Proceed to
+                        Checkout →
+      </a>
+     </aside>
+    </div>
+   </section>
+  </main>
+  <footer class="grid grid-cols-2 md:grid-cols-[1.5fr_1fr_1fr] items-start gap-[18px] md:gap-[25px] bg-white px-[4.5%] lg:px-[max(4.5%,calc((100%-1120px)/2))] py-[35px]">
+   <div>
+    <a class="no-underline text-inherit transition-colors duration-200 inline-block mt-1.5 mr-1 text-sm text-[#252a30] hover:text-[#ef4b24]" href="index.html">
+     <img alt="QuickBite Logo" class="block max-w-full object-cover w-[150px] h-auto" src="assets/images/logo.png" width="150"/>
+    </a>
+   </div>
+   <div>
+    <b class="block text-[15px]">
+     Quick Links
+    </b>
+    <a class="no-underline text-inherit transition-colors duration-200 inline-block mt-1.5 mr-1 text-sm text-[#252a30] hover:text-[#ef4b24]" href="index.html">
+     Home
+    </a>
+    <a class="no-underline text-inherit transition-colors duration-200 inline-block mt-1.5 mr-1 text-sm text-[#252a30] hover:text-[#ef4b24]" href="menu.html">
+     Menu
+    </a>
+    <a class="no-underline text-inherit transition-colors duration-200 inline-block mt-1.5 mr-1 text-sm text-[#252a30] hover:text-[#ef4b24]" href="about.html">
+     About
+    </a>
+    <a class="no-underline text-inherit transition-colors duration-200 inline-block mt-1.5 mr-1 text-sm text-[#252a30] hover:text-[#ef4b24]" href="contact.html">
+     Contact
+    </a>
+   </div>
+   <div>
+    <b class="block text-[15px]">
+     Customer Care
+    </b>
+    <a class="no-underline text-inherit transition-colors duration-200 inline-block mt-1.5 mr-1 text-sm text-[#252a30] hover:text-[#ef4b24]" href="contact.html">
+     Contact Us
+    </a>
+    <a class="no-underline text-inherit transition-colors duration-200 inline-block mt-1.5 mr-1 text-sm text-[#252a30] hover:text-[#ef4b24]" href="contact.html">
+     Help Center
+    </a>
+    <p class="inline-block mt-1.5 mr-1 text-sm text-[#252a30]">
+     hello@quickbite.example
+    </p>
+   </div>
+  </footer>
+  <div class="border-t border-[#34404b] bg-[#151f2a] px-[4.5%] py-[15px] text-center text-[10px] text-[#9da8b4]">
+   © 2026 QuickBite · Fast service
+  </div>
+ </body>
+</html>
